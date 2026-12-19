@@ -1,0 +1,87 @@
+{
+    "threshold": 60,
+    "overall": {
+        "count": 12,
+        "mean": 68.08,
+        "min": 39,
+        "max": 91
+    },
+    "by_branch": {
+        "CSE": {
+            "count": 4,
+            "mean": 68.25,
+            "min": 45,
+            "max": 85
+        },
+        "ECE": {
+            "count": 4,
+            "mean": 65.5,
+            "min": 52,
+            "max": 80
+        },
+        "ME": {
+            "count": 4,
+            "mean": 70.5,
+            "min": 39,
+            "max": 91
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Isha Verma",
+            "Branch": "ECE",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Priya Patel",
+            "Branch": "ME",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sneha Gupta",
+            "Branch": "CSE",
+            "Score": 67,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Anjali Mishra",
+            "Branch": "ECE",
+            "Score": 80,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Deepak Rao",
+            "Branch": "ME",
+            "Score": 64,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Meera Nair",
+            "Branch": "CSE",
+            "Score": 76,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Pooja Joshi",
+            "Branch": "ME",
+            "Score": 88,
+            "Status": "Pass"
+        }
+    ]
+}
